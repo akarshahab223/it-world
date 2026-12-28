@@ -1,0 +1,679 @@
+/* =====================================
+   IT WORLD — BEYOND TECHNOLOGY
+   PREMIUM FUTURISTIC DESIGN
+   ===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #070510;
+    --surface: #100b20;
+    --surface-light: #19112d;
+    --purple: #a855f7;
+    --purple-light: #d8b4fe;
+    --white: #ffffff;
+    --gray: #aaa3bb;
+    --border: rgba(168, 85, 247, 0.25);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND EFFECT */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: #7c3aed;
+    filter: blur(180px);
+    opacity: 0.12;
+    top: 10%;
+    left: -200px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: rgba(10, 7, 20, 0.9);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(20px);
+}
+
+header h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--purple-light);
+    font-size: 25px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px var(--purple);
+}
+
+header h2 span {
+    color: var(--white);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #ddd6e8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--purple-light);
+    text-shadow: 0 0 15px var(--purple);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    padding: 150px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    background:
+        radial-gradient(ellipse at center,
+        rgba(126, 34, 206, 0.25),
+        transparent 65%);
+}
+
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(32px, 5vw, 65px);
+    line-height: 1.3;
+    color: var(--purple-light);
+    margin-bottom: 25px;
+    text-shadow: 0 0 30px rgba(168, 85, 247, 0.6);
+    animation: appear 1s ease;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    color: var(--gray);
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* BUTTONS */
+
+button {
+    background: linear-gradient(135deg, #a855f7, #6d28d9);
+    color: white;
+    border: 1px solid #c084fc;
+    padding: 15px 38px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.3);
+}
+
+button:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 0 35px #a855f7;
+}
+
+/* GENERAL SECTIONS */
+
+section:not(.hero) {
+    padding: 90px 8%;
+}
+
+section h2 {
+    color: var(--purple-light);
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: var(--gray);
+}
+
+/* INFORMATION CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: linear-gradient(145deg, #19112d, #0e0a19);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 35px 28px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    top: 0;
+    left: 0;
+    background: linear-gradient(90deg, transparent, #a855f7, transparent);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--purple);
+    box-shadow: 0 15px 40px rgba(126, 34, 206, 0.2);
+}
+
+.card h3 {
+    color: var(--purple-light);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+/* LINKS */
+
+a {
+    transition: 0.3s ease;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0d0918;
+    border-top: 1px solid var(--border);
+    padding: 45px 20px;
+    text-align: center;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+footer p {
+    margin: 6px;
+}
+
+footer p:first-child {
+    color: var(--purple-light);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 17px;
+}
+
+/* ANIMATIONS */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SELECTION */
+
+::selection {
+    background: #9333ea;
+    color: white;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080611;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #9333ea;
+    border-radius: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 100px 20px;
+    }
+
+    section:not(.hero) {
+        padding: 60px 6%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header h2 {
+        font-size: 21px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
+/* DIGITAL GLOBE */
+.hero-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 380px;
+    perspective: 1000px;
+}
+
+.digital-globe {
+    width: 270px;
+    height: 270px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: radial-gradient(circle, #32105f 0%, #10051f 55%, #05000c 100%);
+    box-shadow:
+        0 0 30px #9b35ff,
+        0 0 70px #731bff,
+        inset 0 0 35px #bd69ff;
+    animation: globeFloat 4s ease-in-out infinite;
+}
+
+.globe-core {
+    font-size: 110px;
+    filter: drop-shadow(0 0 18px #bd69ff);
+    animation: globeSpin 12s linear infinite;
+}
+
+.orbit {
+    position: absolute;
+    width: 330px;
+    height: 120px;
+    border: 2px solid #bd69ff;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #9b35ff;
+}
+
+.orbit-one {
+    transform: rotate(25deg);
+}
+
+.orbit-two {
+    transform: rotate(-35deg);
+    border-color: #ffffff;
+}
+
+.orbit-three {
+    transform: rotate(90deg);
+    border-color: #7c2cff;
+}
+
+.tech-node {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #bd69ff, 0 0 25px #bd69ff;
+}
+
+.node-one { top: 15px; left: 75px; }
+.node-two { bottom: 35px; right: 35px; }
+.node-three { top: 100px; right: 5px; }
+
+.code-symbol {
+    position: absolute;
+    bottom: -55px;
+    color: #d6a5ff;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: 0 0 15px #a855ff;
+}
+
+@keyframes globeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+}
+
+@keyframes globeSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+    .hero-icon {
+        min-height: 320px;
+    }
+
+    .digital-globe {
+        width: 210px;
+        height: 210px;
+    }
+
+    .orbit {
+        width: 260px;
+        height: 100px;
+    }
+
+    .globe-core {
+        font-size: 85px;
+    }
+}
+/* DIGITAL PARTICLES */
+
+.particle {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #bd69ff, 0 0 25px #9b35ff;
+    animation: particleMove 3s ease-in-out infinite alternate;
+}
+
+.particle-one {
+    top: 20px;
+    left: 25px;
+}
+
+.particle-two {
+    bottom: 20px;
+    left: 50%;
+    animation-delay: 1s;
+}
+
+.particle-three {
+    top: 50%;
+    right: 15px;
+    animation-delay: 2s;
+}
+
+@keyframes particleMove {
+    from {
+        transform: translateY(0) scale(1);
+        opacity: 0.5;
+    }
+    to {
+        transform: translateY(-25px) scale(1.6);
+        opacity: 1;
+    }
+}
+/* GLOWING NETWORK LINES */
+
+.network-line {
+    position: absolute;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #bd69ff, #ffffff, transparent);
+    box-shadow: 0 0 12px #a855ff;
+    transform-origin: center;
+    animation: networkPulse 3s ease-in-out infinite;
+}
+
+.line-one {
+    width: 120px;
+    top: 20%;
+    left: -35px;
+    transform: rotate(35deg);
+}
+
+.line-two {
+    width: 140px;
+    bottom: 25%;
+    right: -40px;
+    transform: rotate(-35deg);
+    animation-delay: 1s;
+}
+
+.line-three {
+    width: 100px;
+    top: 50%;
+    right: -45px;
+    transform: rotate(15deg);
+    animation-delay: 2s;
+}
+
+@keyframes networkPulse {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+/* GLOBE HOVER GLOW */
+
+.digital-globe {
+    transition: box-shadow 0.5s ease, filter 0.5s ease;
+}
+
+.digital-globe:hover {
+    box-shadow:
+        0 0 45px #bd69ff,
+        0 0 90px #9b35ff,
+        0 0 130px #731bff,
+        inset 0 0 45px #bd69ff;
+
+    filter: brightness(1.3);
+}
+
+.digital-globe:hover .orbit {
+    box-shadow: 0 0 25px #bd69ff;
+}
+/* DIGITAL STARS BACKGROUND */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.digital-stars {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, #ffffff 99%, transparent),
+        radial-gradient(2px 2px at 70% 20%, #bd69ff 99%, transparent),
+        radial-gradient(3px 3px at 40% 80%, #ffffff 99%, transparent),
+        radial-gradient(2px 2px at 85% 65%, #bd69ff 99%, transparent),
+        radial-gradient(2px 2px at 15% 75%, #ffffff 99%, transparent);
+
+    background-size: 250px 250px;
+    animation: starsMove 12s linear infinite;
+}
+
+.hero-content,
+.hero-icon {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes starsMove {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 250px 250px;
+    }
+}
+/* PREMIUM NEON BUTTON */
+
+.hero-content a button {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #bd69ff;
+    background: linear-gradient(135deg, #731bff, #bd69ff);
+    color: white;
+    padding: 15px 32px;
+    border-radius: 35px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #9b35ff;
+    transition: 0.4s ease;
+}
+
+.hero-content a button:hover {
+    transform: translateY(-5px) scale(1.06);
+    box-shadow:
+        0 0 20px #bd69ff,
+        0 0 45px #9b35ff,
+        0 0 70px #731bff;
+}
+
+.hero-content a button i {
+    margin-left: 8px;
+    transition: 0.4s;
+}
+
+.hero-content a button:hover i {
+    transform: translateX(7px);
+}
+/* ELEGANT IT CARDS */
+
+.card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 28px rgba(155, 53, 255, 0.25);
+}
+
+.card i {
+    transition: transform 0.35s ease;
+}
+
+.card:hover i {
+    transform: scale(1.12);
+}
+/* IT WORLD PREMIUM LOGO */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.brand-it {
+    color: #bd69ff;
+    text-shadow: 0 0 10px #bd69ff, 0 0 20px #9b35ff;
+}
+
+.brand-world {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.brand-dot {
+    color: #bd69ff;
+    font-size: 35px;
+    text-shadow: 0 0 15px #9b35ff;
+}
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    display: inline-block;
+    white-space: nowrap;
+} 
