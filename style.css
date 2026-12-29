@@ -586,10 +586,10 @@ footer p:first-child {
 
 .digital-globe:hover {
     box-shadow:
-        0 0 45px #bd69ff,
+        0 0 45px #d069ff,
         0 0 90px #9b35ff,
         0 0 130px #731bff,
-        inset 0 0 45px #bd69ff;
+        inset 0 0 45px #d069ff;
 
     filter: brightness(1.3);
 }
