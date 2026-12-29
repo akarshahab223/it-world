@@ -22,6 +22,54 @@
     --purple-light: #d8b4fe;
     --white: #ffffff;
     --gray: #aaa3bb;
+   /* KURDISH DESIGN — RTL */
+
+html[lang="ckb"] {
+    direction: rtl;
+}
+
+html[lang="ckb"] body {
+    direction: rtl;
+    text-align: right;
+}
+
+html[lang="ckb"] header {
+    direction: rtl;
+}
+
+html[lang="ckb"] nav {
+    direction: rtl;
+    justify-content: flex-start;
+}
+
+html[lang="ckb"] .hero {
+    direction: rtl;
+    text-align: center;
+}
+
+html[lang="ckb"] .hero h1,
+html[lang="ckb"] .hero h2,
+html[lang="ckb"] .hero p {
+    text-align: center;
+}
+
+html[lang="ckb"] section:not(.hero) {
+    direction: rtl;
+    text-align: right;
+}
+
+html[lang="ckb"] .cards {
+    direction: rtl;
+}
+
+html[lang="ckb"] .card {
+    text-align: right;
+}
+
+html[lang="ckb"] footer {
+    direction: rtl;
+    text-align: center;
+}
     --border: rgba(168, 85, 247, 0.25);
 }
 
