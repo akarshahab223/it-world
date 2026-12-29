@@ -677,3 +677,44 @@ nav a {
     display: inline-block;
     white-space: nowrap;
 } 
+/* KURDISH PAGES STYLE */
+html[lang="ckb"] body {
+    direction: rtl;
+    text-align: right;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* KURDISH HEADER */
+html[lang="ckb"] header {
+    direction: rtl;
+}
+
+/* KURDISH NAVIGATION */
+html[lang="ckb"] nav {
+    direction: rtl;
+}
+
+/* KURDISH HEADINGS */
+html[lang="ckb"] h1,
+html[lang="ckb"] h2,
+html[lang="ckb"] h3 {
+    text-align: right;
+    color: var(--purple-light);
+}
+
+/* KURDISH PARAGRAPHS */
+html[lang="ckb"] p {
+    text-align: right;
+    line-height: 2;
+}
+
+/* KURDISH BUTTONS */
+html[lang="ckb"] button {
+    font-family: inherit;
+}
+
+/* KURDISH FOOTER */
+html[lang="ckb"] footer {
+    direction: rtl;
+    text-align: center;
+}
