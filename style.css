@@ -21,8 +21,9 @@
     --purple: #a855f7;
     --purple-light: #d8b4fe;
     --white: #ffffff;
-    --gray: #aaa3bb;
-   /* KURDISH DESIGN — RTL */
+    --gray: #aaaabb;
+   --border: rgba(168, 85, 247, 0.25);
+   /* KURDISH DESIGN - RTL */
 
 html[lang="ckb"] {
     direction: rtl;
@@ -33,16 +34,40 @@ html[lang="ckb"] body {
     text-align: right;
 }
 
-html[lang="ckb"] header {
-    direction: rtl;
-{
-
+html[lang="ckb"] header,
 html[lang="ckb"] nav {
     direction: rtl;
+}
+
+html[lang="ckb"] nav {
     justify-content: flex-start;
 }
 
 html[lang="ckb"] .hero {
+    direction: rtl;
+    text-align: center;
+}
+
+html[lang="ckb"] .hero h1,
+html[lang="ckb"] .hero h2,
+html[lang="ckb"] .hero p {
+    text-align: center;
+}
+
+html[lang="ckb"] section:not(.hero) {
+    direction: rtl;
+    text-align: right;
+}
+
+html[lang="ckb"] .cards {
+    direction: rtl;
+}
+
+html[lang="ckb"] .card {
+    text-align: right;
+}
+
+html[lang="ckb"] footer {
     direction: rtl;
     text-align: center;
 }
