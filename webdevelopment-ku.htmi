@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development | IT WORLD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>IT WORLD</h1>
+    <p>جیهانی تەکنەلۆژیا</p>
+<nav>
+    <a href="index-ku.html">سەرەکی</a>
+    <a href="about-ku.html">دەربارەی IT</a>
+    <a href="programming-ku.html">پرۆگرامسازی</a>
+    <a href="networking-ku.html">تۆڕەکان</a>
+    <a href="cybersecurity-ku.html">ئاسایشی سایبەری</a>
+    <a href="ai-ku.html">زیرەکی دەستکرد</a>
+    <a href="database-ku.html">بنکەدراوە</a>
+    <a href="webdevelopment-ku.html">گەشەپێدانی وێب</a>
+</nav>
+<div class="language-switch">
+    <a href="webdevelopment.html">🇬🇧 English</a>
+    <a href="webdevelopment-ku.html">کوردی</a>
+</div>
+</header>
+<main>
+    <section>
+        <h2>گەشەپێدانی وێب چییە؟</h2>
+        <p>
+            گەشەپێدانی وێب (Web Development) پرۆسەی دروستکردن
+            و پەرەپێدانی وێبسایت و ئەپلیکەیشنی وێبە.
+            ئەم بوارە دیزاین، پرۆگرامسازی و بەڕێوەبردنی وێبسایت دەگرێتەوە.
+        </p>
+    </section>
+<section>
+    <h2>زمانە سەرەکییەکانی وێب</h2>
+    <ul>
+        <li>HTML – بۆ دروستکردنی پێکهاتەی وێبسایت</li>
+        <li>CSS – بۆ جوانکاری و دیزاینی وێبسایت</li>
+        <li>JavaScript – بۆ زیادکردنی کارلێک و جوڵە</li>
+    </ul>
+</section>
+<section>
+    <h2>جۆرەکانی گەشەپێدانی وێب</h2>
+    <ul>
+        <li>Front-End – ئەو بەشەی بەکارهێنەر دەیبینێت.</li>
+        <li>Back-End – بەشی ناوخۆیی وێبسایت کە لەسەر سێرڤەر کار دەکات.</li>
+        <li>Full-Stack – کارکردن لە هەردوو بەشی Front-End و Back-End.</li>
+    </ul>
+</section>
+<section>
+    <h2>ئامرازەکانی گەشەپێدانی وێب</h2>
+    <ul>
+        <li>Visual Studio Code</li>
+        <li>Google Chrome</li>
+        <li>Git</li>
+        <li>GitHub</li>
+    </ul>
+</section>
+<section>
+    <h2>گرنگی گەشەپێدانی وێب</h2>
+    <p>
+        گەشەپێدانی وێب ڕێگەمان پێدەدات وێبسایت و پلاتفۆرمی
+        ئەلیکترۆنی دروست بکەین بۆ خوێندن، بازرگانی،
+        پەیوەندی و پێشکەشکردنی خزمەتگوزاری.
+    </p>
+</section>
+</main>
+<footer>
+    <p>ئامادەکراوە لەلایەن: Akar Shahab</p>
+    <p>بەشی تەکنەلۆژیای زانیاری (IT)</p>
+    <p>IT WORLD – Beyond Technology</p>
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+</body>
+</html>
