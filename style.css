@@ -766,4 +766,52 @@ html[lang="ckb"] footer {
     direction: rtl;
     text-align: center;
 }
-/* KURDISH LANGUAGE DESIGN
+/* KURDISH LANGUAGE DESIGN — RTL */
+
+html[lang="ckb"] {
+    direction: rtl;
+}
+
+html[lang="ckb"] body {
+    direction: rtl;
+    text-align: right;
+    font-family: Arial, sans-serif;
+}
+
+html[lang="ckb"] header,
+html[lang="ckb"] nav {
+    direction: rtl;
+}
+
+html[lang="ckb"] nav {
+    justify-content: flex-start;
+}
+
+html[lang="ckb"] .hero {
+    direction: rtl;
+    text-align: center;
+}
+
+html[lang="ckb"] .hero h1,
+html[lang="ckb"] .hero h2,
+html[lang="ckb"] .hero p {
+    text-align: center;
+}
+
+html[lang="ckb"] section:not(.hero) {
+    direction: rtl;
+    text-align: right;
+}
+
+html[lang="ckb"] .cards {
+    direction: rtl;
+}
+
+html[lang="ckb"] .card {
+    text-align: right;
+}
+
+html[lang="ckb"] footer {
+    direction: rtl;
+    text-align: center;
+}
